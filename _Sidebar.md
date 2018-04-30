@@ -1,4 +1,5 @@
 - [Home](https://github.com/arguiot/ProType/wiki)
 - [Setup](https://github.com/arguiot/ProType/wiki/Setup)
 - [The Basics](https://github.com/arguiot/ProType/wiki/The-Basics)
-- [View Controller](https://github.com/arguiot/ProType/wiki/View-Controllers)
+- ### Methods and properties
+  - [View Controller](https://github.com/arguiot/ProType/wiki/View-Controllers)
