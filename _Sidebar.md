@@ -1,1 +1,2 @@
 - [Home](https://github.com/arguiot/ProType/wiki)
+- [Setup](https://github.com/arguiot/ProType/wiki/Setup)
