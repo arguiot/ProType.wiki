@@ -1,2 +1,3 @@
 - [Home](https://github.com/arguiot/ProType/wiki)
 - [Setup](https://github.com/arguiot/ProType/wiki/Setup)
+- [View Controller](https://github.com/arguiot/ProType/wiki/View-Controllers)
