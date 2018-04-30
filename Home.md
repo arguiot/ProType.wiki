@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://protype.js.org/ProType/img/ProType.svg" width="200"/>
+    <img src="https://arguiot.github.io/ProType/img/ProType.svg" width="200"/>
     <h1>ProType</h1>
     <h2>The next generation JavaScript framework</h2>
 </div>
