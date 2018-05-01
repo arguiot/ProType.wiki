@@ -1,0 +1,34 @@
+# What are Groups?
+Groups are individual `<div>` in a View. Basically, they are part of a view. Unlike Views, Groups can't be switched to another Group.
+
+# Default Structure
+Here is the default structure of a Group:
+```js
+class Group {
+	init() {
+		// Action triggered when a View Controller is mounting the group
+	}
+	changeHandler(e) {
+		// Will be toggled when a change happens to the state of the class
+	}
+}
+```
+# Methods and Properties
+Methods and properties of the class can be accessed using `this`. Here is a list of the default methods and properties:
+- `this.group`: It's the element where your group is. You can search within this element using `.querySelector()`.
+- `this.groupName`: The name of the current group
+- `this.viewName`: The name of the parent View.
+- `this.state`: A JSON object that will store the data of your group
+- `this.setState(data, handler)`: This method will help us change the state of the group, and toggle the `changeHandler()` method.
+
+# Define a Group
+To define a group, you will first need to create a `<div>` in a view element, like:
+```html
+<div protype="myView">
+    <!-- View Content -->
+    <div protype-group="myGroup">
+        <!-- Group Content -->
+    </div>
+</div>
+```
+> ⚠️ Note that while we can define a View without the `protype=""` attribute, we require the `protype-group=""` attribute for Groups
