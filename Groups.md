@@ -26,9 +26,38 @@ To define a group, you will first need to create a `<div>` in a view element, li
 ```html
 <div protype="myView">
     <!-- View Content -->
-    <div protype-group="myGroup">
+    <div class="group" protype-group="myGroup">
         <!-- Group Content -->
     </div>
 </div>
 ```
 > ⚠️ Note that while we can define a View without the `protype=""` attribute, we require the `protype-group=""` attribute for Groups
+
+Now, we'll need to mount our Group into our View Controller using the `mountGroup()` method:
+```js
+// Our Group
+class Group {
+	init() {
+		// Action triggered when a View Controller is mounting the group
+	}
+	changeHandler(e) {
+		// Will be toggled when a change happens to the state of the class
+	}
+}
+
+// Our Controller
+class MainController extends P.ViewController { // name your controller as you want
+	willShow() {
+		// perform action when the controller is showing up
+		this.mountGroup(
+			this.view.querySelector(".group"), // The Group element
+			Group // The Group class
+		)
+	}
+	willDisappear() {
+		// perform action when the controller is disappearing
+	}
+}
+```
+
+# You're done!
