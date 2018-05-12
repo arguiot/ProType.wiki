@@ -18,3 +18,4 @@ class Group extends P.Group {
     }
 }
 ```
+# Next: [Manage Data](https://github.com/arguiot/ProType/wiki/Manage-Data)
