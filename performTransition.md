@@ -11,3 +11,6 @@ P.performTransition(to, { // to is a String representing a View name.
     animTime: "1s", // duration of the animation
     senderGroup: false // If you want to use a Group for performing a transition, give an Element.
 }
+```
+
+# Next: [Router](https://github.com/arguiot/ProType/wiki/Router)
