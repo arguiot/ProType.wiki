@@ -61,9 +61,9 @@ class MainController extends P.ViewController { // name your controller as you w
 You can also mount multiple groups using `mountGroups()`:
 ```js
 // in your View Controller
-this.mountGroup(
+this.mountGroups(
 	this.view.querySelectorAll(".group"), // All groups element
 	Group // The Group class
 )
 ```
-# You're done!
+# Next: [Router](https://github.com/arguiot/ProType/wiki/Router)
