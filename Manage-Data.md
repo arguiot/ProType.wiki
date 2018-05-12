@@ -59,4 +59,4 @@ class Group extends P.Groups {
      }
 }
 ```
-# Next: [Transitions](https://github.com/arguiot/ProType/wiki/performTransition)
+# Next: [Router](https://github.com/arguiot/ProType/wiki/Router)
