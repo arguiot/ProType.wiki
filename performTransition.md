@@ -13,4 +13,4 @@ P.performTransition(to, { // to is a String representing a View name.
 }
 ```
 
-# Next: [Router](https://github.com/arguiot/ProType/wiki/Router)
+# Next: [Groups](https://github.com/arguiot/ProType/wiki/Groups)
