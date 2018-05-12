@@ -74,4 +74,4 @@ To set the original view, you'll need to add this line at the end of your JS fil
 P.set("myView") // just put one of your view's name
 ```
 
-# Next: [Groups](https://github.com/arguiot/ProType/wiki/Groups)
+# Next: [Transitions](https://github.com/arguiot/ProType/wiki/performTransition)
