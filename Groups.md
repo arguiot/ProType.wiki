@@ -16,7 +16,6 @@ class Group extends P.Group {
 # Methods and Properties
 Methods and properties of the class can be accessed using `this`. Here is a list of the default methods and properties:
 - `this.group`: It's the element where your group is. You can search within this element using `.querySelector()`.
-- `this.groupName`: The name of the current group
 - `this.viewName`: The name of the parent View.
 - `this.state`: A JSON object that will store the data of your group
 - `this.setState(data, handler)`: This method will help us change the state of the group, and toggle the `changeHandler()` method.
@@ -26,12 +25,12 @@ To define a group, you will first need to create a `<div>` in a view element, li
 ```html
 <div protype="myView">
     <!-- View Content -->
-    <div class="group" protype-group="myGroup">
+    <div class="group">
         <!-- Group Content -->
     </div>
 </div>
 ```
-> ⚠️ Note that while we can define a View without the `protype=""` attribute, we require the `protype-group=""` attribute for Groups
+> ⚠️ Note that while we can define a View without the `protype=""` attribute, we don't require a name for groups
 
 Now, we'll need to mount our Group into our View Controller using the `mountGroup()` method:
 ```js
@@ -59,5 +58,12 @@ class MainController extends P.ViewController { // name your controller as you w
 	}
 }
 ```
-
+You can also mount multiple groups using `mountGroups()`:
+```js
+// in your View Controller
+this.mountGroup(
+	this.view.querySelectorAll(".group"), // All groups element
+	Group // The Group class
+)
+```
 # You're done!
