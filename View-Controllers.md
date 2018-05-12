@@ -10,6 +10,10 @@ class MainController extends P.ViewController { // name your controller as you w
 	willDisappear(sender = "Main") {
 		// perform action when the controller is disappearing
 	}
+        // optional:
+        onPipelineChange(pipeline) {
+            // Do something when the pipeline changed
+        }
 }
 ```
 
@@ -20,6 +24,7 @@ Methods and properties of the class can be accessed using `this`. Here is a list
 - `this.views`: This is a list of elements that are considered as views.
 - `this.viewNames`: This is a list of all views' name
 - `this.mountGroup(el, ObjectClass)`: This method will help us mount [Groups](https://github.com/arguiot/ProType/wiki/Groups)
+- `this.pipeline`: It's an object referring to `P.pipeline`
 
 # Define a view (HTML)
 To define the name and the element of view, you have 2 options: HTML or JS, here I'll show you the HTML way.
@@ -33,14 +38,14 @@ We'll start by creating `<div>` element and we'll add the `protype` attribute to
 
 Now, we'll need to associate our Controller to our view:
 
-To do that, we'll use the `autoMount()` method. It will take all the controllers as input, and will associate them to the correct element:
+To do that, we'll use the `autoMount()` method. It will take all the controllers as input, and will associate them with the correct element:
 ```js
 P.autoMount(MainController, ...) // add as much controllers as you have views
 ```
 > ⚠️ Make sure you give your controllers in the order you placed the elements in the DOM
 
 # Define a view (JS)
-As I said earlier, to define the name and the element of view, you have 2 options: HTML or JS, and in this part I'll show you the JS option.
+As I said earlier, to define the name and the element of view, you have 2 options: HTML or JS, and in this part, I'll show you the JS option.
 
 We'll start by creating `<div>` element:
 ```html
