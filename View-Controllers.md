@@ -24,7 +24,8 @@ Methods and properties of the class can be accessed using `this`. Here is a list
 - `this.views`: This is a list of elements that are considered as views.
 - `this.viewNames`: This is a list of all views' name
 - `this.mountGroup(el, ObjectClass)`: This method will help us mount [Groups](https://github.com/arguiot/ProType/wiki/Groups)
-- `this.pipeline`: It's an object referring to `P.pipeline`
+- `this.mountGroups(els, ObjectClass)`: This method will help us mount multiple [Groups](https://github.com/arguiot/ProType/wiki/Groups)
+- `this.pipeline`: It's an object referring to `P.pipeline`, see [Manage Data](https://github.com/arguiot/ProType/wiki/Manage-Data)
 
 # Define a view (HTML)
 To define the name and the element of view, you have 2 options: HTML or JS, here I'll show you the HTML way.
@@ -58,7 +59,7 @@ Now, we'll need to associate our Controller to our view:
 
 To do that, we'll use the `mount()` method. Here is how it work:
 ```js
-P.autoMount([
+P.mount([
    "myView", // the name of your view
    document.querySelector(".myView"), // the view element
    MainController // your controller
