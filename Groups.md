@@ -4,7 +4,7 @@ Groups are individual `<div>` in a View. Basically, they are part of a view. Unl
 # Default Structure
 Here is the default structure of a Group:
 ```js
-class Group {
+class Group extends P.Group {
 	init() {
 		// Action triggered when a View Controller is mounting the group
 	}
