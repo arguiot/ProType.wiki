@@ -5,5 +5,6 @@
   - [View Controller](https://github.com/arguiot/ProType/wiki/View-Controllers)
     - [performTransition](https://github.com/arguiot/ProType/wiki/performTransition)
   - [Groups](https://github.com/arguiot/ProType/wiki/Groups)
+    - [Components](https://github.com/arguiot/ProType/wiki/Components)
   - [Manage Data](https://github.com/arguiot/ProType/wiki/Manage-Data)
   - [Router](https://github.com/arguiot/ProType/wiki/Router)
