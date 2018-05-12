@@ -3,6 +3,7 @@
 - [The Basics](https://github.com/arguiot/ProType/wiki/The-Basics)
 - ### Methods and properties
   - [View Controller](https://github.com/arguiot/ProType/wiki/View-Controllers)
+    - [performTransition](https://github.com/arguiot/ProType/wiki/performTransition)
   - [Groups](https://github.com/arguiot/ProType/wiki/Groups)
-  - [performTransition](https://github.com/arguiot/ProType/wiki/performTransition)
+  - [Manage Data](https://github.com/arguiot/ProType/wiki/Manage-Data)
   - [Router](https://github.com/arguiot/ProType/wiki/Router)
