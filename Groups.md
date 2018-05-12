@@ -66,4 +66,4 @@ this.mountGroups(
 	Group // The Group class
 )
 ```
-# Next: [Router](https://github.com/arguiot/ProType/wiki/Router)
+# Next: [Manage Data](https://github.com/arguiot/ProType/wiki/Manage-Data)
