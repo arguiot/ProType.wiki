@@ -8,8 +8,8 @@ const P = new ProType();
 ... // Your code
 P.performTransition(to, { // to is a String representing a View name.
     animation: "none", // animation name in CSS
-    animTime: "1s", // duration of the animation
-    senderGroup: false // If you want to use a Group for performing a transition, give an Element.
+    duration: "1s", // duration of the animation
+    Group: false // If you want to use a Group for performing a transition, give an Element.
 }
 ```
 
