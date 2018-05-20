@@ -66,4 +66,14 @@ this.mountGroups(
 	Group // The Group class
 )
 ```
+
+# External Groups
+If you have a menu or something you want to always be here, you can mount external groups that will be part of the main process and not the current View.
+
+Here is how you should do it (in code):
+```js
+P.mountExternalGroup(
+    document.querySelector(".myGroup"),
+    myGroup
+```
 # Next: [Components](https://github.com/arguiot/ProType/wiki/Components)
