@@ -75,5 +75,6 @@ Here is how you should do it (in code):
 P.mountExternalGroup(
     document.querySelector(".myGroup"),
     myGroup
+)
 ```
 # Next: [Components](https://github.com/arguiot/ProType/wiki/Components)
