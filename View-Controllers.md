@@ -10,13 +10,15 @@ class MainController extends P.ViewController { // name your controller as you w
 	willDisappear(sender = "Main") {
 		// perform action when the controller is disappearing
 	}
-        // optional:
+        preload() {
+ 		// Do stuff that doesn't require DOM interaction
+ 	}
         onPipelineChange(pipeline) {
             // Do something when the pipeline changed
         }
 }
 ```
-
+> All of the method are optional but it's recommended to use them
 # Methods and Properties
 Methods and properties of the class can be accessed using `this`. Here is a list of the default methods and properties:
 - `this.view`: It's the element where your view is. You can search within this element using `.querySelector()`.
