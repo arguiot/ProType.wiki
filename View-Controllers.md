@@ -1,5 +1,5 @@
 # What are View Controllers?
-View Controllers are classes that will control views. Views are like pages for your app, you can see them as individuals `<body>` tags.
+View Controllers are classes that will control views. Views are like pages for your app, you can see them as individuals `<body>` tags. They use the `display: block` property, so if you have a flexbox grid, or something else, make sure you create another container in order to display everything correctly.
 # Default structure
 Here is the default structure of a View Controller:
 ```js
