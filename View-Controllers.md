@@ -16,6 +16,9 @@ class MainController extends P.ViewController { // name your controller as you w
         onPipelineChange(pipeline) {
             // Do something when the pipeline changed
         }
+        prepareForSegue(nextVC) {
+            // Do something with the next view controller before transition occurs
+        }
 }
 ```
 > All of the method are optional but it's recommended to use them
