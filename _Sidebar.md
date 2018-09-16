@@ -4,6 +4,7 @@
 - ### Methods and properties
   - [View Controller](https://github.com/arguiot/ProType/wiki/View-Controllers)
     - [performTransition](https://github.com/arguiot/ProType/wiki/performTransition)
+    - [Dismiss VCs](https://github.com/arguiot/ProType/wiki/Dismiss-ViewControllers)
   - [Groups](https://github.com/arguiot/ProType/wiki/Groups)
     - [Components](https://github.com/arguiot/ProType/wiki/Components)
   - [Manage Data](https://github.com/arguiot/ProType/wiki/Manage-Data)
